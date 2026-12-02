@@ -4436,8 +4436,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.3,
-      "y": 0.4,
+      "x": 0.3042,
+      "y": 0.4051,
       "uniqueID": "id-699",
       "name": "Housing",
       "ioValues": [
@@ -8233,8 +8233,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.15,
-          "y": 0.25,
+          "x": 0.1468,
+          "y": 0.2606,
           "uniqueID": "id-2701",
           "name": "Feet",
           "topLevel": false,
@@ -8253,8 +8253,8 @@
             },
             {
               "atomType": "Molecule",
-              "x": 0.15,
-              "y": 0.2,
+              "x": 0.1521,
+              "y": 0.221,
               "uniqueID": "id-2705",
               "name": "Foot",
               "topLevel": false,
@@ -9035,8 +9035,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.15,
-          "y": 0.65,
+          "x": 0.1534,
+          "y": 0.6261,
           "uniqueID": "id-842",
           "name": "Body Shell",
           "topLevel": false,
@@ -9503,8 +9503,8 @@
             },
             {
               "atomType": "Molecule",
-              "x": 0.22,
-              "y": 0.65,
+              "x": 0.2235,
+              "y": 0.6402,
               "uniqueID": "id-920",
               "name": "Door Opening",
               "topLevel": false,
@@ -9636,8 +9636,8 @@
               "allAtoms": [
                 {
                   "atomType": "Rotate",
-                  "x": 0.45,
-                  "y": 0.4,
+                  "x": 0.4444,
+                  "y": 0.3966,
                   "uniqueID": "id-1132",
                   "ioValues": [
                     {
@@ -9836,8 +9836,8 @@
                 },
                 {
                   "atomType": "Molecule",
-                  "x": 0.1,
-                  "y": 0.4,
+                  "x": 0.1038,
+                  "y": 0.3938,
                   "uniqueID": "id-948",
                   "name": "Vent Hole",
                   "topLevel": false,
@@ -9957,8 +9957,8 @@
                 },
                 {
                   "atomType": "Molecule",
-                  "x": 0.3,
-                  "y": 0.4,
+                  "x": 0.3022,
+                  "y": 0.3881,
                   "uniqueID": "id-971",
                   "name": "Vent Column Pair",
                   "ioValues": [
