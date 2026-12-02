@@ -6,5 +6,38 @@
 
 
 
- 
+ # Ninja Fireside360 Outdoor Heater & Fire Pit (OF101)
+
+Model of the Ninja Fireside360 propane fire pit and outdoor heater (OF101 series, shown in Cyberspace Blue, OF101CY), built to its published size. Units are mm, Z is up from the ground, and the control panel faces -Y.
+
+## Overall size
+- 554 x 554 x 731.5 mm (21.81 x 21.81 x 28.8 in), matching SharkNinja's listed 21.81 in L x 21.81 in W x 28.82 in H.
+- The widest part is the wire guard (554 mm). The body is 508 mm (20.0 in) across.
+- The top of the fire bowl's rim is the highest point.
+
+## Key dimensions (mm)
+| Part | Dimension |
+|---|---|
+| Feet (4) | 70 dia x 37 tall, on a 193 radius at 45 degrees |
+| Body shell | 508 OD, 1.2 wall, Z 37 to 550 |
+| Top collar and deck | 508 OD, Z 550 to 587 |
+| Control panel recess | 141 x 299, R38 corners, centered at Z 379.5, face up to 14 recessed |
+| Knobs | 35 dia, centers at Z 383.5 (flame) and 289.6 (heater) |
+| Logo badge | 94 x 48, centered at Z 470 |
+| Side vents | 5 staggered rows of 4.3 holes, Z 439 to 471, 76 degrees wide on each side |
+| Rear door | 89 degrees of the shell, Z 47 to 543, hinged on the -X edge |
+| Heat emitter | 410 OD, Z 587 to 695, 9 rows x 144 perforations (3.7 dia), Z 619 to 682 |
+| Fire bowl | 412 OD rim at Z 731.5, basin floor 300 dia at Z 664 |
+| Wire guard | five 6 mm rings, 554 OD, Z 600 to 704 at 26 pitch; inner top ring 508 dia at Z 717; 9 stays at 40 degrees |
+| Ceramic rocks | 22 rocks, 52 x 48 |
+
+## How it was measured
+- Overall size: SharkNinja's product listing. The 22.5 in Fireside360 top cover fits over the guard, which confirms the 21.8 in width is the guard.
+- Everything else: measured from SharkNinja's product renders with a fitted perspective camera, checked against the feet and vents in two views. Rear door and bowl from review photos. Expect about +/-3 mm on interior features.
+
+## Adjustable
+- Housing > Door Open Angle: degrees the rear tank door swings open (0 = closed).
+
+
+
 

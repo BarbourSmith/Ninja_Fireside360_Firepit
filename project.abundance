@@ -4408,6 +4408,21 @@
       ]
     },
     {
+      "atomType": "Readme",
+      "x": 0.8,
+      "y": 0.75,
+      "uniqueID": "id-2699",
+      "name": "README",
+      "ioValues": [
+        {
+          "name": "value",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ],
+      "readMeText": "# Ninja Fireside360 Outdoor Heater & Fire Pit (OF101)\n\nModel of the Ninja Fireside360 propane fire pit and outdoor heater (OF101 series, shown in Cyberspace Blue, OF101CY), built to its published size. Units are mm, Z is up from the ground, and the control panel faces -Y.\n\n## Overall size\n- 554 x 554 x 731.5 mm (21.81 x 21.81 x 28.8 in), matching SharkNinja's listed 21.81 in L x 21.81 in W x 28.82 in H.\n- The widest part is the wire guard (554 mm). The body is 508 mm (20.0 in) across.\n- The top of the fire bowl's rim is the highest point.\n\n## Key dimensions (mm)\n| Part | Dimension |\n|---|---|\n| Feet (4) | 70 dia x 37 tall, on a 193 radius at 45 degrees |\n| Body shell | 508 OD, 1.2 wall, Z 37 to 550 |\n| Top collar and deck | 508 OD, Z 550 to 587 |\n| Control panel recess | 141 x 299, R38 corners, centered at Z 379.5, face up to 14 recessed |\n| Knobs | 35 dia, centers at Z 383.5 (flame) and 289.6 (heater) |\n| Logo badge | 94 x 48, centered at Z 470 |\n| Side vents | 5 staggered rows of 4.3 holes, Z 439 to 471, 76 degrees wide on each side |\n| Rear door | 89 degrees of the shell, Z 47 to 543, hinged on the -X edge |\n| Heat emitter | 410 OD, Z 587 to 695, 9 rows x 144 perforations (3.7 dia), Z 619 to 682 |\n| Fire bowl | 412 OD rim at Z 731.5, basin floor 300 dia at Z 664 |\n| Wire guard | five 6 mm rings, 554 OD, Z 600 to 704 at 26 pitch; inner top ring 508 dia at Z 717; 9 stays at 40 degrees |\n| Ceramic rocks | 22 rocks, 52 x 48 |\n\n## How it was measured\n- Overall size: SharkNinja's product listing. The 22.5 in Fireside360 top cover fits over the guard, which confirms the 21.8 in width is the guard.\n- Everything else: measured from SharkNinja's product renders with a fitted perspective camera, checked against the feet and vents in two views. Rear door and bowl from review photos. Expect about +/-3 mm on interior features.\n\n## Adjustable\n- Housing > Door Open Angle: degrees the rear tank door swings open (0 = closed).\n",
+      "global": true
+    },
+    {
       "atomType": "Output",
       "x": 0.98,
       "y": 0.5,
@@ -4873,7 +4888,7 @@
                     },
                     {
                       "name": "Radius",
-                      "ioValue": 15.9
+                      "ioValue": 15
                     }
                   ],
                   "topLevel": false,
@@ -4930,7 +4945,7 @@
                         },
                         {
                           "name": "cornerRadius",
-                          "ioValue": 15.9
+                          "ioValue": 15
                         }
                       ],
                       "interpreterVersion": 1,
@@ -8217,6 +8232,356 @@
           "fileTypeVersion": 1
         },
         {
+          "atomType": "Molecule",
+          "x": 0.15,
+          "y": 0.25,
+          "uniqueID": "id-2701",
+          "name": "Feet",
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-2703",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.15,
+              "y": 0.2,
+              "uniqueID": "id-2705",
+              "name": "Foot",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-2706",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Circle",
+                  "x": 0.1,
+                  "y": 0.3,
+                  "uniqueID": "id-2707",
+                  "ioValues": [
+                    {
+                      "name": "diameter",
+                      "ioValue": 70
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Extrude",
+                  "x": 0.25,
+                  "y": 0.3,
+                  "uniqueID": "id-2708",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 32
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.4,
+                  "y": 0.3,
+                  "uniqueID": "id-2709",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 5
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Circle",
+                  "x": 0.1,
+                  "y": 0.6,
+                  "uniqueID": "id-2710",
+                  "ioValues": [
+                    {
+                      "name": "diameter",
+                      "ioValue": 64
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Extrude",
+                  "x": 0.25,
+                  "y": 0.6,
+                  "uniqueID": "id-2711",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 5
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Fusion",
+                  "x": 0.55,
+                  "y": 0.45,
+                  "uniqueID": "id-2712",
+                  "ioValues": [
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "unionType": "Fusion"
+                },
+                {
+                  "atomType": "Color",
+                  "x": 0.7,
+                  "y": 0.45,
+                  "uniqueID": "id-2713",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "selectedColor": "Black"
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-2707",
+                  "ap2ID": "id-2708"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-2708",
+                  "ap2ID": "id-2709"
+                },
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-2709",
+                  "ap2ID": "id-2712"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-2710",
+                  "ap2ID": "id-2711"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-2711",
+                  "ap2ID": "id-2712"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-2712",
+                  "ap2ID": "id-2713"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-2713",
+                  "ap2ID": "id-2706"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Move",
+              "x": 0.3,
+              "y": 0.2,
+              "uniqueID": "id-2714",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 136.47
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 136.47
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 0
+                }
+              ]
+            },
+            {
+              "atomType": "GitHubMolecule",
+              "x": 0.45,
+              "y": 0.2,
+              "uniqueID": "id-2715",
+              "name": "RotatePattern",
+              "ioValues": [
+                {
+                  "name": "Shape",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Number",
+                  "ioValue": 4
+                },
+                {
+                  "name": "Angle",
+                  "ioValue": 90
+                }
+              ],
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 1,
+                  "y": 0.5,
+                  "uniqueID": "id-2716",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0254,
+                  "y": 0.1538,
+                  "uniqueID": "id-2717",
+                  "name": "Shape",
+                  "type": "geometry",
+                  "options": []
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0254,
+                  "y": 0.2462,
+                  "uniqueID": "id-2718",
+                  "name": "Number",
+                  "options": []
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0254,
+                  "y": 0.3385,
+                  "uniqueID": "id-2719",
+                  "name": "Angle",
+                  "options": []
+                },
+                {
+                  "atomType": "Code",
+                  "x": 0.6,
+                  "y": 0.4,
+                  "uniqueID": "id-2720",
+                  "ioValues": [
+                    {
+                      "name": "shape",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "count",
+                      "ioValue": 4
+                    },
+                    {
+                      "name": "angle",
+                      "ioValue": 90
+                    }
+                  ],
+                  "interpreterVersion": 1,
+                  "code": "function run(\n  shape: Assembly,\n  count: number = 3,\n  angle: number = 20,\n) {\n  const axis: [number, number, number] = [0, 0, 1];\n  const center: [number, number, number] = [0, 0, 0];\n  const center2D: [number, number] = [center[0], center[1]];\n  const anglePerCopy = angle;\n  const shapesArray: Assembly[] = [];\n\n  for (let i = 0; i < count; i++) {\n    const rotationAngle = anglePerCopy * i;\n\n    const rotatedAssembly = new Assembly(shape).onLeafs((leaf) => {\n      if (leaf.is2D()) {\n        // For 2D shapes, rotating about the plane normal is done entirely\n        // within the plane. Do NOT also pivot the plane or the rotation doubles.\n        leaf.geometry = leaf.geometry.clone().rotate(rotationAngle, center2D);\n      } else {\n        leaf.geometry = leaf.geometry.clone().rotate(rotationAngle, center, axis);\n      }\n      return leaf;\n    });\n\n    shapesArray.push(rotatedAssembly);\n  }\n\n  return shapesArray;\n}",
+                  "compiledCode": "\"use strict\";\nfunction run(shape, count = 3, angle = 20) {\n    const axis = [0, 0, 1];\n    const center = [0, 0, 0];\n    const center2D = [center[0], center[1]];\n    const anglePerCopy = angle;\n    const shapesArray = [];\n    for (let i = 0; i < count; i++) {\n        const rotationAngle = anglePerCopy * i;\n        const rotatedAssembly = new Assembly(shape).onLeafs((leaf) => {\n            if (leaf.is2D()) {\n                // For 2D shapes, rotating about the plane normal is done entirely\n                // within the plane. Do NOT also pivot the plane or the rotation doubles.\n                leaf.geometry = leaf.geometry.clone().rotate(rotationAngle, center2D);\n            }\n            else {\n                leaf.geometry = leaf.geometry.clone().rotate(rotationAngle, center, axis);\n            }\n            return leaf;\n        });\n        shapesArray.push(rotatedAssembly);\n    }\n    return shapesArray;\n}\n"
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "shape",
+                  "ap1ID": "id-2717",
+                  "ap2ID": "id-2720"
+                },
+                {
+                  "ap2Name": "count",
+                  "ap1ID": "id-2718",
+                  "ap2ID": "id-2720"
+                },
+                {
+                  "ap2Name": "angle",
+                  "ap1ID": "id-2719",
+                  "ap2ID": "id-2720"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-2720",
+                  "ap2ID": "id-2716"
+                }
+              ],
+              "parentRepo": {
+                "owner": "BarbourSmith",
+                "repoName": "RotatePattern",
+                "privateRepo": false,
+                "dateModified": "2026-09-11T21:25:18Z"
+              },
+              "unitsKey": "Inches",
+              "fileTypeVersion": 1,
+              "scaleToProjectUnits": true,
+              "lastReloadedFromGithubAt": 1796239395723
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-2705",
+              "ap2ID": "id-2714"
+            },
+            {
+              "ap2Name": "Shape",
+              "ap1ID": "id-2714",
+              "ap2ID": "id-2715"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-2715",
+              "ap2ID": "id-2703"
+            }
+          ],
+          "fileTypeVersion": 1
+        },
+        {
           "atomType": "Output",
           "x": 0.98,
           "y": 0.5,
@@ -8227,316 +8592,6 @@
               "ioValue": "__GEOMETRY_INPUT__"
             }
           ]
-        },
-        {
-          "atomType": "Molecule",
-          "x": 0.15,
-          "y": 0.2,
-          "uniqueID": "id-703",
-          "name": "Foot",
-          "topLevel": false,
-          "allAtoms": [
-            {
-              "atomType": "Output",
-              "x": 0.98,
-              "y": 0.5,
-              "uniqueID": "id-705",
-              "ioValues": [
-                {
-                  "name": "number or geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                }
-              ]
-            },
-            {
-              "atomType": "Circle",
-              "x": 0.1,
-              "y": 0.3,
-              "uniqueID": "id-707",
-              "ioValues": [
-                {
-                  "name": "diameter",
-                  "ioValue": 70
-                }
-              ]
-            },
-            {
-              "atomType": "Extrude",
-              "x": 0.25,
-              "y": 0.3,
-              "uniqueID": "id-710",
-              "ioValues": [
-                {
-                  "name": "geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "height",
-                  "ioValue": 32
-                }
-              ]
-            },
-            {
-              "atomType": "Move",
-              "x": 0.4,
-              "y": 0.3,
-              "uniqueID": "id-714",
-              "ioValues": [
-                {
-                  "name": "geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "xDist",
-                  "ioValue": 0
-                },
-                {
-                  "name": "yDist",
-                  "ioValue": 0
-                },
-                {
-                  "name": "zDist",
-                  "ioValue": 5
-                }
-              ]
-            },
-            {
-              "atomType": "Circle",
-              "x": 0.1,
-              "y": 0.6,
-              "uniqueID": "id-720",
-              "ioValues": [
-                {
-                  "name": "diameter",
-                  "ioValue": 64
-                }
-              ]
-            },
-            {
-              "atomType": "Extrude",
-              "x": 0.25,
-              "y": 0.6,
-              "uniqueID": "id-723",
-              "ioValues": [
-                {
-                  "name": "geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "height",
-                  "ioValue": 5
-                }
-              ]
-            },
-            {
-              "atomType": "Fusion",
-              "x": 0.55,
-              "y": 0.45,
-              "uniqueID": "id-727",
-              "ioValues": [
-                {
-                  "name": "Shape 1",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "Shape2",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                }
-              ],
-              "unionType": "Fusion"
-            },
-            {
-              "atomType": "Color",
-              "x": 0.7,
-              "y": 0.45,
-              "uniqueID": "id-733",
-              "ioValues": [
-                {
-                  "name": "geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                }
-              ],
-              "selectedColor": "Black"
-            }
-          ],
-          "allConnectors": [
-            {
-              "ap2Name": "geometry",
-              "ap1ID": "id-707",
-              "ap2ID": "id-710"
-            },
-            {
-              "ap2Name": "geometry",
-              "ap1ID": "id-710",
-              "ap2ID": "id-714"
-            },
-            {
-              "ap2Name": "Shape 1",
-              "ap1ID": "id-714",
-              "ap2ID": "id-727"
-            },
-            {
-              "ap2Name": "geometry",
-              "ap1ID": "id-720",
-              "ap2ID": "id-723"
-            },
-            {
-              "ap2Name": "Shape2",
-              "ap1ID": "id-723",
-              "ap2ID": "id-727"
-            },
-            {
-              "ap2Name": "geometry",
-              "ap1ID": "id-727",
-              "ap2ID": "id-733"
-            },
-            {
-              "ap2Name": "number or geometry",
-              "ap1ID": "id-733",
-              "ap2ID": "id-705"
-            }
-          ],
-          "fileTypeVersion": 1
-        },
-        {
-          "atomType": "Move",
-          "x": 0.3,
-          "y": 0.2,
-          "uniqueID": "id-736",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "xDist",
-              "ioValue": 136.47
-            },
-            {
-              "name": "yDist",
-              "ioValue": 136.47
-            },
-            {
-              "name": "zDist",
-              "ioValue": 0
-            }
-          ]
-        },
-        {
-          "atomType": "GitHubMolecule",
-          "x": 0.45,
-          "y": 0.2,
-          "uniqueID": "id-748",
-          "name": "RotatePattern",
-          "ioValues": [
-            {
-              "name": "Shape",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Number",
-              "ioValue": 4
-            },
-            {
-              "name": "Angle",
-              "ioValue": 90
-            }
-          ],
-          "topLevel": false,
-          "allAtoms": [
-            {
-              "atomType": "Output",
-              "x": 1,
-              "y": 0.5,
-              "uniqueID": "id-743",
-              "ioValues": [
-                {
-                  "name": "number or geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                }
-              ]
-            },
-            {
-              "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.1538,
-              "uniqueID": "id-744",
-              "name": "Shape",
-              "type": "geometry",
-              "options": []
-            },
-            {
-              "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.2462,
-              "uniqueID": "id-745",
-              "name": "Number",
-              "options": []
-            },
-            {
-              "atomType": "Input",
-              "x": 0.0254,
-              "y": 0.3385,
-              "uniqueID": "id-746",
-              "name": "Angle",
-              "options": []
-            },
-            {
-              "atomType": "Code",
-              "x": 0.6,
-              "y": 0.4,
-              "uniqueID": "id-747",
-              "ioValues": [
-                {
-                  "name": "shape",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "count",
-                  "ioValue": 4
-                },
-                {
-                  "name": "angle",
-                  "ioValue": 90
-                }
-              ],
-              "interpreterVersion": 1,
-              "code": "function run(\n  shape: Assembly,\n  count: number = 3,\n  angle: number = 20,\n) {\n  const axis: [number, number, number] = [0, 0, 1];\n  const center: [number, number, number] = [0, 0, 0];\n  const center2D: [number, number] = [center[0], center[1]];\n  const anglePerCopy = angle;\n  const shapesArray: Assembly[] = [];\n\n  for (let i = 0; i < count; i++) {\n    const rotationAngle = anglePerCopy * i;\n\n    const rotatedAssembly = new Assembly(shape).onLeafs((leaf) => {\n      if (leaf.is2D()) {\n        // For 2D shapes, rotating about the plane normal is done entirely\n        // within the plane. Do NOT also pivot the plane or the rotation doubles.\n        leaf.geometry = leaf.geometry.clone().rotate(rotationAngle, center2D);\n      } else {\n        leaf.geometry = leaf.geometry.clone().rotate(rotationAngle, center, axis);\n      }\n      return leaf;\n    });\n\n    shapesArray.push(rotatedAssembly);\n  }\n\n  return shapesArray;\n}",
-              "compiledCode": "\"use strict\";\nfunction run(shape, count = 3, angle = 20) {\n    const axis = [0, 0, 1];\n    const center = [0, 0, 0];\n    const center2D = [center[0], center[1]];\n    const anglePerCopy = angle;\n    const shapesArray = [];\n    for (let i = 0; i < count; i++) {\n        const rotationAngle = anglePerCopy * i;\n        const rotatedAssembly = new Assembly(shape).onLeafs((leaf) => {\n            if (leaf.is2D()) {\n                // For 2D shapes, rotating about the plane normal is done entirely\n                // within the plane. Do NOT also pivot the plane or the rotation doubles.\n                leaf.geometry = leaf.geometry.clone().rotate(rotationAngle, center2D);\n            }\n            else {\n                leaf.geometry = leaf.geometry.clone().rotate(rotationAngle, center, axis);\n            }\n            return leaf;\n        });\n        shapesArray.push(rotatedAssembly);\n    }\n    return shapesArray;\n}\n"
-            }
-          ],
-          "allConnectors": [
-            {
-              "ap2Name": "shape",
-              "ap1ID": "id-744",
-              "ap2ID": "id-747"
-            },
-            {
-              "ap2Name": "count",
-              "ap1ID": "id-745",
-              "ap2ID": "id-747"
-            },
-            {
-              "ap2Name": "angle",
-              "ap1ID": "id-746",
-              "ap2ID": "id-747"
-            },
-            {
-              "ap2Name": "number or geometry",
-              "ap1ID": "id-747",
-              "ap2ID": "id-743"
-            }
-          ],
-          "parentRepo": {
-            "owner": "BarbourSmith",
-            "repoName": "RotatePattern",
-            "privateRepo": false,
-            "dateModified": "2026-09-11T21:25:18Z"
-          },
-          "unitsKey": "Inches",
-          "fileTypeVersion": 1,
-          "scaleToProjectUnits": true,
-          "lastReloadedFromGithubAt": 1796239395723
         },
         {
           "atomType": "Molecule",
@@ -10880,18 +10935,8 @@
           "ap2ID": "id-836"
         },
         {
-          "ap2Name": "geometry",
-          "ap1ID": "id-703",
-          "ap2ID": "id-736"
-        },
-        {
-          "ap2Name": "Shape",
-          "ap1ID": "id-736",
-          "ap2ID": "id-748"
-        },
-        {
           "ap2Name": "Shape 1",
-          "ap1ID": "id-748",
+          "ap1ID": "id-2701",
           "ap2ID": "id-836"
         },
         {
